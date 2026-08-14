@@ -10,7 +10,7 @@ summary: "Menschen in Not gibt es überall: Rund um und her gibt es viele, denen
 source: pfarrplaner
 source_id: "104@www.pfarrplaner.de"
 cover_alt: "Titelbild zur Predigt \"Besser als Trostpflaster\"."
-audio: audio.mp3
+audio: besser-als-trostpflaster.mp3
 audio_duration: "17:04"
 legacy_id: 104
 events:
